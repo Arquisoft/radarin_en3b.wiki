@@ -8,3 +8,14 @@
 - Marcos Tobías
 
 Comenzamos el trabajo
+
+
+# ACTA #2 11/02/2021 
+## Presentes: 
+- Juan Buenaga
+- Miguel Ligero
+- Carmen Rendueles
+- Juan Rodríguez
+- Marcos Tobías
+
+Instalamos Ruby y AsciiDoctor y comenzamos a trabajar en la documentacion
