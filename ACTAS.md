@@ -73,3 +73,20 @@ We assigned the tasks to the members:
 * Álvaro -> PODs connection and login management
 * Juan B. -> Database
 * Juan R. -> Run locations dinamically and show them on a list
+
+# ACTA #6 11/03/2021 
+## Attendants: 
+- Juan Buenaga
+- Miguel Ligero
+- Carmen Rendueles
+- Juan Rodríguez
+- Marcos Tobías
+- Álvaro Requejo
+
+We assigned the tasks to the members for this week:
+* Marcos -> 
+* Miguel -> 
+* Carmen -> 
+* Álvaro -> 
+* Juan B. -> 
+* Juan R. -> 
