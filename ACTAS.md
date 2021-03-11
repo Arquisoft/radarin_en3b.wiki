@@ -84,9 +84,9 @@ We assigned the tasks to the members:
 - Álvaro Requejo
 
 We assigned the tasks to the members for this week:
-* Marcos -> 
-* Miguel -> 
-* Carmen -> 
-* Álvaro -> 
-* Juan B. -> 
-* Juan R. -> 
+We had planned to write tests for this week but the teacher told us that it was not the main goal for now because it is going to be explained on the classes in the future, so we decided to postpone the tests.
+* Miguel -> Send locations from mobile to db
+* Carmen and Marcos -> Take the friends from POD to mobile views
+* Álvaro -> Login of the mobile app
+* Juan B. -> Load locations from db to webapp
+* Juan R. -> Fix map centering
