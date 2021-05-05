@@ -1,5 +1,16 @@
 ## Welcome to the radarin_en3b wiki!
 ### Minutes:
 * [Minute #1](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2301-04-02-2021)
-* [Minute #2]
-* [Minute #2]
+* [Minute #2](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2302-11-02-2021)
+* [Minute #3](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2303-16-02-2021)
+* [Minute #4](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2304-18-02-2021)
+* [Minute #5](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2305-25-02-2021)
+* [Minute #6](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2306-04-03-2021)
+* [Minute #7](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2307-11-03-2021)
+* [Minute #8](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2308-18-03-2021)
+* [Minute #9](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2309-25-03-2021)
+* [Minute #10](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2310-08-04-2021)
+* [Minute #11](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2311-14-04-2021)
+* [Minute #12](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2312-15-04-2021)
+* [Minute #13](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2313-22-04-2021)
+* [Minute #14](https://github.com/Arquisoft/radarin_en3b/wiki/Minute-%2314-29-04-2021)
